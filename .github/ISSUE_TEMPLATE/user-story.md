@@ -1,5 +1,5 @@
 ---
-name: user story
+name: User story
 about: this template is for create user stories
 title: ''
 labels: ''
@@ -14,14 +14,4 @@ assignees: ''
  ### Details and Assumptions
  * [document what you know]
    
- ### Acceptance Criteria  
-   
- ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
- ```
-
-Copied!
-
-Wrap Toggled!
+ ### Acceptance Criteria
